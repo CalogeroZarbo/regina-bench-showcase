@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "know-business-g00000",
+  "desc": "MMLU-Pro test riga 0 cat=business (gold I)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Typical advertising regulatory bodies suggest, for example that adverts must not: encourage _________, cause unnecessary ________ or _____, and must not cause _______ offence.\n\nA. Safe practices, Fear, Jealousy, Trivial\nB. Unsafe practices, Distress, Joy, Trivial\nC. Safe practices, Wants, Jealousy, Trivial\nD. Safe practices, Distress, Fear, Trivial\nE. Unsafe practices, Wants, Jealousy, Serious\nF. Safe practices, Distress, Jealousy, Serious\nG. Safe practices, Wants, Fear, Serious\nH. Unsafe practices, Wants, Fear, Trivial\nI. Unsafe practices, Distress, Fear, Serious\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "I"
+  }
+ },
+ {
+  "id": "know-business-g00010",
+  "desc": "MMLU-Pro test riga 10 cat=business (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A marketing research firm contracts with clients to conduct a complete marketing research project from data collection, analysis, and reporting. It is a__________ firm.\n\nA. Data collection firm.\nB. Freelance agency.\nC. Data analysis firm.\nD. Survey firm.\nE. Full-service agency.\nF. Tabulation agency.\nG. Marketing agency.\nH. Research firm.\nI. Consultant.\nJ. Field agency.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-business-g00020",
+  "desc": "MMLU-Pro test riga 20 cat=business (gold J)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "(a) Given the two discount series of 30-10-2(1/2) % and 25-15-2%, which is better? (b) Given the discount series 15-15% and the single rate of 30%, which is better?\n\nA. The series 30-10-2(1/2)% and the single rate of 25% are better\nB. The single rate of 25% and the series 15-15% are better\nC. The series 30-10-2(1/2) % and the series 15-15% are better\nD. The series 25-15-2% and the single rate of 30% are better\nE. The series 30-10-2(1/2)% is better, but there is no difference between the series 15-15% and the single rate of 30%\nF. Both discount series are equally beneficial\nG. The series 25-15-2% is better, and the series 15-15% and the single rate of 30% are equally beneficial\nH. The series 25-15-2% and the series 15-15% are better\nI. The series 25-15-2% and the single rate of 25% are better\nJ. The series 30-10-2(1/2) % and the single rate of 30% are better\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "J"
+  }
+ },
+ {
+  "id": "know-business-g00030",
+  "desc": "MMLU-Pro test riga 30 cat=business (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Steven Moore purchased a new car for $3,462.20, including taxes and all other charges. He wishes to pay for it in 35 months. Find his monthly payments.\n\nA. $100.20\nB. $102.55\nC. $110.35\nD. $95.46\nE. $98.92\nF. $96.06\nG. $107.49\nH. $105.23\nI. $89.78\nJ. $93.20\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-business-g00040",
+  "desc": "MMLU-Pro test riga 40 cat=business (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Determine the number of men needed to build a boat in 77 days if it takes 36 men 132 days to build one.\n\nA. 84 men\nB. 36 men\nC. 99 men\nD. 132 men\nE. 45 men\nF. 70 men\nG. 62 men\nH. 50 men\nI. 77 men\nJ. 120 men\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-business-g00050",
+  "desc": "MMLU-Pro test riga 50 cat=business (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mr. Torres owns 350 shares of Krescostock paying a quarterly dividend of $1.20 per share, with an extra year-end dividend of $.30 per share. What was his total income from the stock for the year?\n\nA. $1,920\nB. $1,710\nC. $1,470\nD. $1,680\nE. $1,595\nF. $1,260\nG. $1,890\nH. $1,785\nI. $2,000\nJ. $1,650\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-business-g00060",
+  "desc": "MMLU-Pro test riga 60 cat=business (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "This is the sharing of meaning created through the transmission of information:\n\nA. Understanding.\nB. Interpretation.\nC. Perception.\nD. Communication.\nE. Transmission.\nF. Reception.\nG. Feedback.\nH. Exchange.\nI. Transfer.\nJ. Noise.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-business-g00070",
+  "desc": "MMLU-Pro test riga 70 cat=business (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Mr. Norman Schwartz, age 30, wants to take out a $15,000 insurance policy. What will be his difference in annual premiums between a 20-payment life policy and an ordinary life paid-up-at 65 policy? If he dies at age 62, how much will he have paid in for each policy?\n\nA. $30.55\nB. $29.55\nC. $34.55\nD. $32.55\nE. $33.55\nF. $28.55\nG. $27.55\nH. $26.55\nI. $31.55\nJ. $25.55\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-business-g00080",
+  "desc": "MMLU-Pro test riga 80 cat=business (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ike Waterman and Sean Cole invested $20,000 and $10,000 respectively in a fast food store. Each partner receives 6% of his investment. The remaining profit is to be shared equally. If the profit last year was $10,400, what was each partner's share?\n\nA. Waterman's share was $4,700 and Cole's share was $5,700\nB. Waterman's share was $6,200 and Cole's share was $4,200\nC. Waterman's share was $5,200 and Cole's share was $5,200\nD. Waterman's share was $5,000 and Cole's share was $5,400\nE. Waterman's share was $5,500 and Cole's share was $4,900\nF. Waterman's share was $6,000 and Cole's share was $4,400\nG. Waterman's share was $5,100 and Cole's share was $5,300\nH. Waterman's share was $4,800 and Cole's share was $5,600\nI. Waterman's share was $5,800 and Cole's share was $4,600\nJ. Waterman's share was $4,500 and Cole's share was $5,900\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-business-g00090",
+  "desc": "MMLU-Pro test riga 90 cat=business (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the future value obtained When $5,000 is saved annually for 20 years at 5% compounded quarterly.\n\nA. $150,000\nB. $165,000\nC. $170,148.75\nD. $175,000\nE. $125,000\nF. $210,000\nG. $190,000\nH. $160,000\nI. $180,000\nJ. $200,000\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-law-g00100",
+  "desc": "MMLU-Pro test riga 100 cat=law (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "An officer stopped a car for having a burned out headlight and license plate light. When the driver could not produce a driver's license, the officer asked him if he minded if they searched the vehicle. The officer did not advise the driver that he had a right to refuse consent or that if he refused his decision would be honored, but there was nothing duplicitous or coercive in the officer's conduct. The driver smiled and said \"of course, no problem.\" The officer found stolen bank checks under the rear seat. In a later suppression motion, the driver claimed that his consent was not voluntary. What will the court most likely decide on that issue?\n\nA. The consent was voluntarily given and was not the result of coercion or duress.\nB. The consent was involuntary because the officer did not have a warrant to search the car.\nC. The consent was involuntary because it was the product of implied duress.\nD. The consent was involuntary because the driver did not explicitly say the words \"I consent.\"\nE. The consent was involuntary because the officer found stolen bank checks in the car.\nF. The consent was involuntary because the officer did not advise the driver of his right to refuse.\nG. The consent became voluntary as a matter of law when the driver failed to produce a driver's license.\nH. The consent was voluntary because the officer asked politely.\nI. The consent was voluntarily given because the driver smiled and was cooperative.\nJ. The consent was involuntary as the driver was not informed about the consequences of refusal.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-law-g00110",
+  "desc": "MMLU-Pro test riga 110 cat=law (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A man was in jail after being arrested for burglary. When the police attempted to question him, the man invoked his Miranda rights and refused to answer any questions. The man was subsequently tried, convicted, and sentenced to a prison term for the burglary. Three years later, while the man was serving his prison sentence for the burglary, a police detective from a nearby town questioned him about an unsolved homicide. The detective did not know that the man had invoked Miranda at an earlier time. that the man had invoked Miranda at an earlier time. The man waived his Miranda rights and made several incriminating statements to the detective. When he was later charged with the homicide, the man moved to suppress these statements, claiming that his earlier refusal to waive his Miranda rights should have been honored. Should the court suppress the statements?\n\nA. No, because the man's prior invocation of his Miranda rights did not preclude the later interrogation.\nB. Yes, because the man was under duress while being interrogated in prison.\nC. Yes, because the man had earlier invoked his Miranda rights, and the police were not permitted to resume questioning, even after a time lapse of years.\nD. Yes, because the man was not informed of his Miranda rights before the second interrogation.\nE. No, because the man was serving a prison sentence, which nullifies his Miranda rights.\nF. Yes, because the detective should have been informed of the man's earlier invocation of his Miranda rights.\nG. No, because the detective was unaware that the man had originally invoked his Miranda rights.\nH. Yes, because the man was incarcerated, and his earlier invocation of his Miranda rights shielded him from further questioning until shielded him from further questioning until he was released.\nI. No, because the new charge of homicide is unrelated to the original burglary charge.\nJ. No, because the man willingly waived his Miranda rights during the second interrogation.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-law-g00120",
+  "desc": "MMLU-Pro test riga 120 cat=law (gold I)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A widow owned an apartment building. Several years ago, a student, in a signed writing, entered a three-year lease agreement with the widow. The student agreed to pay $800 monthly rent for the third-floor apartment in the widow's building. The original three-year term had long since expired, but the student had continued to pay his rent, and the widow continued to accept it. If the widow had chosen to evict the student immediately upon the end of the three-year period, and before she had accepted the next rent check, the student's strongest argument to prevent eviction, if true, would have been that\n\nA. the student had a right to stay as he had been residing there for more than three years.\nB. the widow had not given the student requisitenotice for terminating a term of years.\nC. the student had made improvements to the property, thus extending the leasehold.\nD. the student had a verbal agreement with the widow to extend the lease.\nE. the terms of the leasehold contract were binding on both parties.\nF. the widow had accepted rent for the following month before the three-year period ended.\nG. the student was protected from eviction due to his status as a student.\nH. the widow had not clearly communicated the end of the lease term.\nI. the widow had not given the student requisitenotice for terminating a periodic tenancy.\nJ. the leasehold contract was void ab initio.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "I"
+  }
+ },
+ {
+  "id": "know-law-g00130",
+  "desc": "MMLU-Pro test riga 130 cat=law (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A neighborhood homeowners' association hired a security company to provide an armed guard to patrol the neighborhood. One evening, the guard saw a young man stealing a rake that a homeowner in the neighborhood had left outside in his yard. The guard ran toward the young man. Seeing the guard, the young man dropped the rake and began to flee. Believing that the young man was about to escape, the guard pulled out his gun and fired a shot at the young man. The bullet struck the young man in the arm. If the young man asserts a claim against the security company for damages for his injuries, the young man will\n\nA. prevail, because the guard did not give a warning that he had a gun and was about to shoot.\nB. not prevail, because the homeowner's association approved the use of force in such situations.\nC. prevail, because the guard should have called the police instead of taking matters into his own hands.\nD. not prevail, because the guard acted within his rights to protect property within the neighborhood.\nE. prevail, because the guard used unreasonable force to protect the homeowner's property.\nF. not prevail, because the young man was engaged in theft when he was shot.\nG. not prevail, because the injury was a result of the young man's own criminal activity.\nH. not prevail, because the young man was trespassing on the homeowner's property.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-law-g00140",
+  "desc": "MMLU-Pro test riga 140 cat=law (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A college student and her boyfriend lived together in a one-bedroom apartment in Los Angeles. They were engaged to be married when they purchased an undeveloped parcel of land on a hillside overlooking the Pacific. The deed, which was properly executed and recorded, named the student and the boyfriend as grantees, \"not as tenants in common but as joint tenants with right of survivorship. \"Thereafter, the boyfriend, who was experiencing financial difficulties, offered to sell the property to his co-worker. Without the student's knowledge, the boyfriend executed a deed that purported to convey the hillside property to the co-worker in fee simple. The boyfriend signed his name and forged the student's name. He then delivered the deed of conveyance to the co-worker, who paid the boyfriend $150,000, which was the fair market value of the property. The co-worker immediately recorded the deed received from the boyfriend. The common law joint tenancy is unmodified by statute. Title to the property in question is now in\n\nA. the co-worker, the student and the boyfriend as joint tenants with right of survivorship.\nB. the co-worker as owner in fee simple.\nC. the boyfriend and the student as joint tenants with right of survivorship.\nD. the co-worker and the boyfriend as tenants in common.\nE. the co-worker and the student as joint tenants with right of survivorship.\nF. the co-worker and the boyfriend as joint tenants with right of survivorship.\nG. the co-worker and the student as tenants in common.\nH. the co-worker, the student and the boyfriend as tenants in common.\nI. the boyfriend as owner in fee simple.\nJ. the student as owner in fee simple.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-law-g00150",
+  "desc": "MMLU-Pro test riga 150 cat=law (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "After the murder of his brother, a man published the following notice in the local newspaper:\"REWARDAny person who supplies information leading to the arrest and conviction of the murderer of my brother will be paid $10,000. \"An amateur detective, without knowledge of the reward notice, began investigating the matter as a result of his own curiosity kindled by the sensationalism surrounding the brother's murder. One week later, the detective secured information that led to the arrest and later conviction of the murderer. During the murder trial, the detective found out about the reward and demanded the $10,000 from the man. In an action by the detective to recover the $10,000 reward, he will\n\nA. succeed, because his actions led to the arrest and conviction of the murderer.\nB. not succeed, because he did not accept the offer before fulfilling the conditions.\nC. not succeed, because he did not have knowledge of the reward.\nD. not succeed, because the reward offer was not communicated to him directly.\nE. succeed, because the reward notice was a unilateral contract.\nF. succeed, because he was unaware of the offer.\nG. succeed, because his apprehension of the murderer created a contract implied in law.\nH. not succeed, because he was not officially hired to investigate the case.\nI. not succeed, because his investigation was not a bargained-for exchange.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-law-g00160",
+  "desc": "MMLU-Pro test riga 160 cat=law (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A football team entered into a 10-year lease with a city for use of the city's athletic stadium. Five years into the lease, the team threatened to leave the stadium and move to another city. The city sued the team in federal court, seeking a permanent injunction to prevent the team from breaching its lease and leaving. In its answer, the team included a counterclaim seeking $10 million in damages for losses caused by the city's alleged failure to properly maintain the stadium, as the lease required. The team demanded a jury trial on the counterclaim. The city moved to try its claim for a permanent injunction before the trial on the team's counterclaim. The team objected and moved that the jury trial of its counterclaim be held before the trial of the city's injunction claim. How should the court rule on the parties' motions?\n\nA. The court should first hold a nonjury trial of the city's claim without giving binding effect to its findings or conclusions in the later jury trial of the team's counterclaim.\nB. The court should first hold a jury trial of the team's counterclaim, and its findings should be binding in the later nonjury trial of the city's claim.\nC. The court should first hold a nonjury trial of the team's counterclaim, and then a jury trial of the city's claim.\nD. The court should schedule a jury trial of both the city's claim and the team's counterclaim.\nE. The court should hold a simultaneous jury trial of the team's counterclaim and nonjury trial of the city's claim.\nF. The court should first hold a jury trial of the city's claim, and then a nonjury trial of the team's counterclaim.\nG. The court should first hold a jury trial of the team's counterclaim, and then a nonjury trial of the issues remaining in the city's claim.\nH. The court should schedule a nonjury trial of both the city's claim and the team's counterclaim.\nI. The court should first hold a nonjury trial of the city's claim, and then a jury trial of the issues remaining in the team's counterclaim.\nJ. The court should first hold a nonjury trial of the city's claim, and its findings should be binding in the later jury trial of the team's counterclaim.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-law-g00170",
+  "desc": "MMLU-Pro test riga 170 cat=law (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Walter, a widower, died in 1997 leaving $1,000,000 to Trend Trust Company in trust to pay the income to his son, Stan, for life. Stan was married to Morgana and had two children, Andrew and Beverly. Walter's will provided in part:\"The net income from this trust shall be paid to my son, Stan, for his life. Upon Stan's death, the net income is to be paid to any widow of Stan. Upon the death of Stan's widow, Trend Trust Company shall then pay the income (from said trust) to the living children of my sister, Harriet, in equal shares. \"Harriet's only surviving child, Grace, was born in 2001. Both Stan and Morgana died in an airplane crash in 2009. There is no statute modifying the common law in this jurisdiction. Harriet, on behalf of Grace, brings an appropriate action against the Trend Trust Company and Walter's estate to allow the distribution of the income from said trust to be paid to Grace. Is Harriet likely to prevail in this action?\n\nA. No, because the provisions under which Grace was intended to take violate the Rule against Perpetuities.\nB. Yes, because Grace is the only surviving child of Harriet and therefore is entitled to the income from the trust.\nC. Yes, because the death of Stan and Morgana in an airplane crash in 2009 triggered the provision for the income to be paid to the living children of Harriet.\nD. Yes, because that was Walter's intent.\nE. No, because the trust was to be paid to Grace only after the death of any widow of Stan, and Morgana's death nullified this provision.\nF. Yes, because there is no statute modifying the common law in this jurisdiction that would prevent Grace from receiving the income from the trust.\nG. Yes, because all other persons who would have had any claim to the income from the trust corpus are deceased.\nH. No, because the trust explicitly states that the income is to be paid to the living children of Harriet only after the death of Stan's widow.\nI. No, because the Rule against Perpetuities prevents the trust from being held indefinitely.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-law-g00180",
+  "desc": "MMLU-Pro test riga 180 cat=law (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "One night, a victim was in her home when she heard the doorbell ring. When the victim opened the door, she was confronted by three defendants. They pushed the victim inside her house and threatened her with bodily harm if she didn't cooperate. After tying her up with ropes, the trio then proceeded to ransack the victim's home. They then placed many of the victim's valuables and other possessions into a large sack and hurriedly left her house. What crimes should the defendants be convicted of?\n\nA. Assault only.\nB. Kidnapping, assault, and robbery.\nC. Kidnapping and larceny.\nD. Robbery only.\nE. Assault, battery, and robbery.\nF. Robbery and burglary.\nG. Kidnapping, larceny, and burglary.\nH. Larceny and assault.\nI. Larceny, robbery, and burglary.\nJ. Assault, battery, larceny, and burglary.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-law-g00190",
+  "desc": "MMLU-Pro test riga 190 cat=law (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A state's constitution reserves to the people of each municipality in the state the power of referendum with respect to all questions that the municipality is authorized to control by legislation. A real estate developer applied for a zoning change to permit construction of a water park on land he owned in a city within the state. While the application was pending, the city's charter was amended by popular vote so as to require that any changes in land use agreed to by the city council be approved by a 55% vote in a referendum. The city planning commission and the city council both approved the proposed zoning change. However, the commission rejected the developer's subsequent application for \"recreational area\" approval for the proposed water park on the grounds that the council's rezoning action had not been submitted to a referendum. Assume that while the action was pending in the state court, the proposed zoning change was defeated in a referendum. Which would be the most applicable rule of constitutional law with respect to the referendum procedure when applied to a rezoning ordinance?\n\nA. The referendum procedure is violative of the due process clause of the FourteenthAmendment.\nB. The referendum procedure is arbitrary and capricious and thus should be held invalid as an unlawful delegation of legislative power.\nC. The referendum procedure is not applicable in this context as it is only for state-wide legislation.\nD. The referendum procedure as a basic instrument of the democratic process does not violate the due process clause of the Fourteenth Amendment.\nE. The referendum procedure is a violation of the equal protection clause of the Fourteenth Amendment.\nF. The referendum procedure is valid only if it is not influenced by external factors.\nG. The referendum procedure is unconstitutional as it infringes on the rights of property owners.\nH. The referendum procedure is only applicable in cases of major legislative changes, not zoning changes.\nI. The referendum procedure in this context is invalid as against publicpolicy.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-psycholo-g00200",
+  "desc": "MMLU-Pro test riga 200 cat=psychology (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is psychology?\n\nA. Psychology is the study of the legal system and its effects on human behavior.\nB. Psychology is the study of the behavior of living organisms.\nC. Psychology is the examination of human interaction.\nD. Psychology is the investigation of chemical processes in the laboratory.\nE. Psychology is the research of plant life.\nF. Psychology is the study of the mind.\nG. Psychology is the science of behavior.\nH. Psychology is the analysis of historical human events.\nI. Psychology is the exploration of planetary systems.\nJ. Psychology is the study of the physical body and its functions.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-psycholo-g00210",
+  "desc": "MMLU-Pro test riga 210 cat=psychology (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are three factors that influence our olfactory experience?\n\nA. Temperature, humidity, and light intensity\nB. Sound intensity, pitch, and duration\nC. Color, texture, and size of the substance\nD. Volume, density, and mass of the substance\nE. Altitude, air pressure, and geographic location\nF. Quality, concentration, and rate of flow of the stimulus\nG. Dietary habits, exercise frequency, and sleep patterns\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-psycholo-g00220",
+  "desc": "MMLU-Pro test riga 220 cat=psychology (gold J)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Describe the four major types of conduct disorders and the main characteristics of each.\n\nA. Phobias, PTSD, OCD, panic disorder\nB. Oppositional defiant disorder, intermittent explosive disorder, kleptomania, pyromania\nC. Attention deficit disorder, conduct disorder, separation anxiety disorder, reactive attachment disorder\nD. Depression, anxiety, bipolar disorder, schizophrenia\nE. Somatic symptom disorder, dissociative identity disorder, conversion disorder, factitious disorder\nF. Narcissistic personality disorder, borderline personality disorder, histrionic personality disorder, antisocial personality disorder\nG. ADHD, autism, dyslexia, dyspraxia\nH. Learning disabilities, language disorders, motor skills disorders, cognitive disorders\nI. Eating disorders, sleep-wake disorders, impulse-control disorders, neurocognitive disorders\nJ. Antisocial reactions, dyssocial reactions, addictions, and sexual deviations\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "J"
+  }
+ },
+ {
+  "id": "know-psycholo-g00230",
+  "desc": "MMLU-Pro test riga 230 cat=psychology (gold I)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "When we convert total number of errors on a test to percent correct, or vice versa, we are performing which type of transformation\n\nA. Exponential\nB. Sinusoidal\nC. Polynomial\nD. Quadratic\nE. Rational\nF. Cumulative\nG. Nonlinear\nH. Logarithmic\nI. Linear\nJ. Curvilinear\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "I"
+  }
+ },
+ {
+  "id": "know-psycholo-g00240",
+  "desc": "MMLU-Pro test riga 240 cat=psychology (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The mother of a 31-year-old client that you have been seeing for six months calls to check on her son's progress. She says that she is very concerned about her son and wants to know if there is anything she can do to help him. As an ethical psychologist, you:\n\nA. advise her in general terms about how she can help her son.\nB. suggest she should engage in regular conversation with her son about his feelings.\nC. suggest she should provide emotional support for her son.\nD. tell her that you cannot discuss her son’s condition with her.\nE. ask her to encourage her son to talk more openly about his therapy sessions.\nF. tell her to read more about the condition her son is suffering from.\nG. disclose detailed information about her son's progress in therapy.\nH. recommend she seeks her own therapy to better understand her son's situation.\nI. suggest that she make an appointment so you can discuss the matter in person.\nJ. suggest that she come to therapy with her son at his next appointment.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-psycholo-g00250",
+  "desc": "MMLU-Pro test riga 250 cat=psychology (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Xavier is beginning his first year of college. He is eager to find a few other freshmen to \"hang out\" with. Psychologists would say that Xavier is motivated by a(n)\n\nA. conformity need\nB. affiliation need\nC. appreciation need\nD. assimilation need\nE. acclimatization need\nF. attachment need\nG. recognition need\nH. validation need\nI. independence need\nJ. fraternization need\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-psycholo-g00260",
+  "desc": "MMLU-Pro test riga 260 cat=psychology (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How doesAllport'sconcept of functional autonomy differ from most other theories of motivation?\n\nA. Functional autonomy permits a relative divorce from the past of the organism\nB. Functional autonomy maintains that current motives are directly tied to an individual's history\nC. Functional autonomy posits that behavior is always a reaction to immediate stimuli\nD. Functional autonomy indicates that motivation decreases as the organism ages\nE. Functional autonomy relies heavily on biological drives\nF. Functional autonomy suggests all behavior is a result of learned associations\nG. Functional autonomy is solely determined by external rewards and punishments\nH. Functional autonomy emphasizes past experiences\nI. Functional autonomy requires constant biological reinforcement\nJ. Functional autonomy is only applicable in early childhood development\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-psycholo-g00270",
+  "desc": "MMLU-Pro test riga 270 cat=psychology (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "List and describe the important methods of investigation in psychology.\n\nA. Investigation methods include placebo-controlled studies, double-blind experiments, and longitudinal research.\nB. Methods include introspection, dream analysis, and free association.\nC. Key methods are telepathy, astrology, and phrenology.\nD. The major methods of psychology are: the individual case study, naturalistic observation, tests, interviews and surveys, and experimentation.\nE. Methods involve case law review, cross-examination, and witness testimony.\nF. Methods include evaluation, observation, and statistical analysis.\nG. Methods include deduction, induction, and analogy.\nH. Methods encompass brain scanning, genetic mapping, and evolutionary tracking.\nI. Primary methods are psychoanalysis, behaviorism, and humanistic approaches.\nJ. Methods include hypothesis testing, qualitative analysis, and correlation studies.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-psycholo-g00280",
+  "desc": "MMLU-Pro test riga 280 cat=psychology (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In order to deal with the legal issue of age discrimination, iris important for the psychologist to know that, with regard to the firing of an employee, evidence of age discrimination exists\n\nA. only when the employee is over the retirement age\nB. whenever an older employee is fired, regardless of the reason\nC. whenever the employee's age is considered in any employment decision\nD. whenever the employee's age, instead of work performance, is the basis for firing\nE. only when company policy reflects adverse impact on older workers\nF. only when the employee has filed a formal complaint about age discrimination\nG. only when there are multiple cases of age discrimination in the same company\nH. whenever the affected employee can demonstrate substantial economic loss\nI. whenever a younger employee is hired to replace an older one\nJ. only when the majority of employees in a given age group are adversely affected economically\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-psycholo-g00290",
+  "desc": "MMLU-Pro test riga 290 cat=psychology (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The classic aging pattern is defined as 2 decline on which subtest(s) of the Wechsler Adult Intelligence Scale-Revised\n\nA. Arithmetic and Digit Span subtests\nB. All subtests except Block Design\nC. Similarities and Picture Completion subtests\nD. Vocabulary subtest only\nE. All Performance subtests\nF. Block Design subtest only\nG. All subtests except Vocabulary\nH. Information and Comprehension subtests\nI. All Verbal subtests\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-biology-g00300",
+  "desc": "MMLU-Pro test riga 300 cat=biology (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "List and compare the tissues that support and hold together theother tissues of the body.\n\nA. Endocrine tissue provides the main structural support for the body's tissues.\nB. Muscular tissue supports and hold together the body\nC. Epithelial tissue holds the body together\nD. Vascular tissue, which includes veins and arteries, is the main supportive tissue of the body.\nE. Nervous tissue is the main supporting structure\nF. Reproductive tissue is the key structure for supporting and holding together the body.\nG. Connective tissue supports and holds together structures of the body and includes bone, cartilage, blood, and fibrous connective tissue.\nH. Lymphatic tissue is the sole tissue that supports and holds together other tissues of the body.\nI. Sensory tissue supports and binds all other tissues in the body.\nJ. Adipose tissue is the primary tissue responsible for supporting and holding together the body.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-biology-g00310",
+  "desc": "MMLU-Pro test riga 310 cat=biology (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The energy given up by electrons as they move through the electron transport chain is used to\n\nA. produce ATP\nB. create carbon dioxide\nC. make FADH2\nD. synthesize proteins\nE. make glucose\nF. produce water\nG. break down ATP\nH. produce ADP\nI. make NADH\nJ. break down glucose\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-biology-g00320",
+  "desc": "MMLU-Pro test riga 320 cat=biology (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Cleavage symmetry arising from early cell divisions that occur at an oblique angle to the polar axis is known as\n\nA. rotational cleavage\nB. radial cleavage\nC. transverse cleavage\nD. holoblastic cleavage\nE. concentric cleavage\nF. superficial cleavage\nG. bilateral cleavage\nH. spiral cleavage\nI. meroblastic cleavage\nJ. oblique cleavage\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-biology-g00330",
+  "desc": "MMLU-Pro test riga 330 cat=biology (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Describe the various types of evidence from living organisms whichsupport the theory of evolution.\n\nA. Evidence from historical records, archaeological findings, and fossils\nB. Evidence from geography, climate, and environment\nC. Evidence from astronomical observations, planetary movements, and meteorological patterns\nD. Evidence from taxonomy, morphology, comparative biochemistry, embryological structures and development, and genetics.\nE. Evidence from the study of pure mathematics, abstract algebra, and number theory\nF. Evidence from linguistic development, written language evolution, and communication systems\nG. Evidence from the use of artificial intelligence, machine learning, and computational simulations in biology\nH. Evidence from dietary patterns, culinary traditions, and nutrition science\nI. Evidence from social behavior, communication, and cultural practices\nJ. Evidence from medical advancements, pharmaceutical inventions, and healthcare practices\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-biology-g00340",
+  "desc": "MMLU-Pro test riga 340 cat=biology (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How is the mating response in houseflies,Muscadomestica, controlled?\n\nA. The mating response in houseflies is controlled by the intensity of the male flies' wing vibrations.\nB. The mating response in houseflies is influenced primarily by the time of day, regardless of other conditions.\nC. The mating response in houseflies is determined by the male flies' prior mating experiences.\nD. The mating response in houseflies is controlled by the pheromone (Z)-9-tricosene produced by females and the activity of the individual male flies, both of which are under genetic control.\nE. The mating response in houseflies is controlled by the age of the male flies.\nF. The mating response in houseflies is controlled by the temperature and light conditions.\nG. The mating response in houseflies is regulated by the humidity levels in the environment.\nH. The mating response in houseflies is controlled by the nutritional status of the female flies.\nI. The mating response in houseflies is controlled by the dominance hierarchy established among male flies.\nJ. The mating response in houseflies is controlled by the physical appearance of the females.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-biology-g00350",
+  "desc": "MMLU-Pro test riga 350 cat=biology (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What hormones are involved with the changes that occur in a pubescent female and male?\n\nA. Cortisol, aldosterone, and adrenal androgens\nB. Insulin, glucagon, and somatostatin\nC. Cholecystokinin, ghrelin, and leptin\nD. Vasopressin, erythropoietin, and renin\nE. Epinephrine, norepinephrine, and dopamine\nF. Melatonin, serotonin, and endorphins\nG. Growth hormone, prolactin, and oxytocin\nH. FSH (follicle stimulating hormone), LH (luteinizing hormone), estrogen, progesterone, and testosterone\nI. Calcitonin, parathyroid hormone, and vitamin D\nJ. Thyroxine (T4) and triiodothyronine (T3)\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-biology-g00360",
+  "desc": "MMLU-Pro test riga 360 cat=biology (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Using conditioning, how can one determine the sensitivity of a dog's hearing to sounds of different frequencies?\n\nA. By checking the dog's ear structure\nB. By observing the dog's natural behavior\nC. By using operant conditioning and observing the dog's response to different sound frequencies\nD. By training the dog to bark at certain frequencies\nE. By analyzing the dog's brain waves while exposed to different frequencies\nF. By using a series of whistles with varying frequencies and observing the point of inaudibility\nG. By measuring the dog's heart rate response to different sound frequencies\nH. By using classical conditioning and pairing sounds with a visual stimulus\nI. By using a hearing test device\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-biology-g00370",
+  "desc": "MMLU-Pro test riga 370 cat=biology (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Of the following anatomical structures, which is homologous to the wing of a bird?\n\nA. Flipper of a cetacean\nB. Antennae of a butterfly\nC. Wing of a butterfly\nD. Hindlimb of an elephant\nE. Forelimb of a crocodile\nF. Dorsal fin of a shark\nG. Shell of a turtle\nH. Horn of a rhinoceros\nI. Hindlimb of a kangaroo\nJ. Tail of a beaver\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-biology-g00380",
+  "desc": "MMLU-Pro test riga 380 cat=biology (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is implied by the theory ofuniformitarianism?\n\nA. Uniformitarianism indicates that human activity is the primary driver of geological change.\nB. Uniformitarianism posits that the earth is static and unchanging over time.\nC. Uniformitarianism implies rapid geological changes.\nD. Uniformitarianism suggests that the same geological processes observed today did not operate in the past.\nE. Uniformitarianism infers that geological processes occur exclusively during catastrophic events.\nF. Uniformitarianism asserts that the earth's geological features were formed in a single, divine creation event.\nG. Uniformitarianism implies that animals and plants continually undergo a process of organic evolution and that the earth must be much older than a few thousand years.\nH. Uniformitarianism assumes that the rate of geological change is unpredictable and chaotic.\nI. Uniformitarianism states that geological forces have changed over time.\nJ. Uniformitarianism suggests the earth is only a few thousand years old.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-biology-g00390",
+  "desc": "MMLU-Pro test riga 390 cat=biology (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does asexual reproduction take place in the bryophytes ?In the lower vascular plants?\n\nA. Lower vascular plants reproduce asexually by fragmentation, while bryophytes do not reproduce asexually.\nB. Lower vascular plants use binary fission for asexual reproduction, while bryophytes use spores.\nC. Bryophytes and some lower vascular plants carry out asexual reproduction through budding, forming gemmae cups or vegetative reproduction.\nD. Bryophytes reproduce asexually through binary fission.\nE. Lower vascular plants reproduce asexually by producing spores.\nF. Both bryophytes and lower vascular plants reproduce asexually exclusively through spores.\nG. Bryophytes reproduce asexually by producing seeds, which is also a common method in lower vascular plants.\nH. Both bryophytes and lower vascular plants reproduce asexually by producing bulbs.\nI. Bryophytes and lower vascular plants do not reproduce asexually.\nJ. Bryophytes use vegetative reproduction, while lower vascular plants reproduce asexually through the production of miniaturized adult plants.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-chemistr-g00400",
+  "desc": "MMLU-Pro test riga 400 cat=chemistry (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A recipe for artificial sea water is NaCl, 26.518 g/kg; MgCl_2, 2.447 g/kg; MgSO_4, 3.305 g/kg; CaCl_2, 1.141 g/kg; KCl, .725 g/kg; NaHCO_3, .202 g/kg; NaBr, .083 g/kg. All of these salts are dissolved in water to make a total weight of 1000 g. What are the chlorinity and salinity of the solution?\n\nA. 1.7% chlorinity, 3.2% salinity\nB. 2.1% chlorinity, 3.5% salinity\nC. 1.7% chlorinity, 3.8% salinity\nD. 2.0% chlorinity, 3.6% salinity\nE. 1.9% chlorinity, 3.433% salinity\nF. 1.6% chlorinity, 3.3% salinity\nG. 2.2% chlorinity, 3.7% salinity\nH. 2.1% chlorinity, 3.2% salinity\nI. 1.9% chlorinity, 3.5% salinity\nJ. 1.8% chlorinity, 3.1% salinity\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-chemistr-g00410",
+  "desc": "MMLU-Pro test riga 410 cat=chemistry (gold I)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "An E. coli culture will grow to a limiting concentration of about 10^9 cell per cm^3. At this concentration what percentage of the total volume of the culture medium is occupied by the cells? Assume that an E. coli cell is cylindrical and that it is 2.0\\mu long and has a 1.0\\mu diameter.\n\nA. 0.25%\nB. 0.57%\nC. 0.0314%\nD. .0157%\nE. 1.57%\nF. 3.14%\nG. 25%\nH. 15.7%\nI. .157%\nJ. 5.7%\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "I"
+  }
+ },
+ {
+  "id": "know-chemistr-g00420",
+  "desc": "MMLU-Pro test riga 420 cat=chemistry (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "For PCI_5\\rightleftarrows PCl_3 + CI_2 , K = 33.3 at 760°K . Suppose 1.00g of PCI_5is injected into a 500-ml evacuated flask at 760°K and it is allowed to come into equilibrium. What percent of the PCI_5 will decompose?M.W. of PCI_5 = 208.235.\n\nA. 25 % dissociated\nB. 80 % dissociated\nC. 40 % dissociated\nD. 70 % dissociated\nE. 10 % dissociated\nF. 75 % dissociated\nG. 60 % dissociated\nH. 99.9 % dissociated\nI. 50 % dissociated\nJ. 90 % dissociated\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-chemistr-g00430",
+  "desc": "MMLU-Pro test riga 430 cat=chemistry (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A gas in two dimensions is enclosed in a rectangular container. Calculate the number of molecular collisions on a unit length of the container.\n\nA. Z = [(Nc^2) / (π)]\nB. Z = [(Nc) / (2π)]\nC. Z = [2(Nc) / (π)]\nD. Z = [(Nc) / (π)]\nE. Z = [(N/c) / (π)]\nF. Z = [(2Nc) / (π^2)]\nG. Z = [π(Nc) / (2)]\nH. Z = [4(Nc) / (π)]\nI. Z = [(Nc) / (4π)]\nJ. Z = [(N+c) / (π)]\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-chemistr-g00440",
+  "desc": "MMLU-Pro test riga 440 cat=chemistry (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "At 25°C, sucrose and water form an ideal solution and the solu-bility of sucrose in the water is 6.2molal. Calculate the heat of fusion of sucrose given that its molecular weight is 342, melting point is 200°C and the heat of fusion of water is 1400 cal/mole.\n\nA. 3650 cal = 3.65 kcal\nB. 3750 cal = 3.75 kcal\nC. 4000 cal = 4.0 kcal\nD. 4100 cal = 4.1 kcal\nE. 3200 cal = 3.2 kcal\nF. 3900 cal = 3.9 kcal\nG. 3500 cal = 3.5 kcal\nH. 3800 cal = 3.8 kcal\nI. 3000 cal = 3.0 kcal\nJ. 3400 cal = 3.4 kcal\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-chemistr-g00450",
+  "desc": "MMLU-Pro test riga 450 cat=chemistry (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "If you mix 50ml of 5.0 × 10-^4 M Ca(NO_3)_2 and 50ml of 2.0 × 10-^4 M NaF to give 100ml of solution, will precipitation occur? The K_sp of CaF_2 is 1.7 × 10-^10 .\n\nA. The mixture is saturated\nB. Precipitation will occur only under high-pressure conditions\nC. Precipitation will occur\nD. Precipitation should NOT occur\nE. Precipitation will occur instantaneously\nF. Cannot determine without further information\nG. The mixture will never reach saturation\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-chemistr-g00460",
+  "desc": "MMLU-Pro test riga 460 cat=chemistry (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A chemist is given an unknown element X. He finds that the element X has an atomic weight of 210.197amuand consists of only two isotopes,^210X and ^212X. If the masses of these isotopes are, respectively, 209.64 and 211.66amu, what is the relative abun-dance of the two isotopes?\n\nA. 70%, 30%\nB. 75%, 25%\nC. 72.42%, 27.587%\nD. 50%, 50%\nE. 67.89%, 32.11%\nF. 85%, 15%\nG. 60%, 40%\nH. 80%, 20%\nI. 55%, 45%\nJ. 65.5%, 34.5%\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-chemistr-g00470",
+  "desc": "MMLU-Pro test riga 470 cat=chemistry (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the mass of one molecule of cholesterol (C27H46O, molecular mass = 386)?\n\nA. 3 × 10^-23 g\nB. 7.15 × 10^-22 g\nC. 1.38 × 10^-21 g\nD. 6.41 × 10^-22 g\nE. 8.41 × 10^-22 g\nF. 1 × 10^-22 g\nG. 5 × 10^-23 g\nH. 2.38 × 10^-21 g\nI. 1.5 × 10^-21 g\nJ. 2.5 × 10^-21 g\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-chemistr-g00480",
+  "desc": "MMLU-Pro test riga 480 cat=chemistry (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Calculate the uncertainty $\\Delta L_z$ for the hydrogen-atom stationary state: $2 p_z$.\n\nA. 1\nB. 0.75\nC. 2\nD. 4\nE. 0.5\nF. 3\nG. 0\nH. 2.5\nI. 0.25\nJ. 1.5\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-chemistr-g00490",
+  "desc": "MMLU-Pro test riga 490 cat=chemistry (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hydrogen chloride (HCl) is used industrially in the manufacture of fabric dyes. The acidic properties of HCl arise because the H-Cl bond is polar. The observed dipole moment, u_obs, of HCl is 1.03 D and the H-Cl bond distance is 1.28 \\AA. Estimate the percent ionic character of the HCl bond. Electron charge, e = 4.8 × 10^-18 esu.\n\nA. 20.5 %\nB. 19.3 %\nC. 23.7 %\nD. 16.8 %\nE. 25.2 %\nF. 18.4 %\nG. 10.9 %\nH. 12.3 %\nI. 15.0 %\nJ. 11.6 %\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-other-g00500",
+  "desc": "MMLU-Pro test riga 500 cat=other (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The second stage of the advertising campaign is to establish ________, or to become known as trustworthy and believable.\n\nA. identity\nB. authenticity\nC. influence\nD. legitimacy\nE. reliability\nF. agency\nG. resonance\nH. visibility\nI. recognition\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-other-g00510",
+  "desc": "MMLU-Pro test riga 510 cat=other (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "During the 20th century, how has the focus of security studies changed regarding military security?\n\nA. The importance of military security in security studies has decreased over the course of the 20th century, with a shifting focus towards personal and societal security.\nB. The focus of security studies has been on military security throughout the 20th century, but there has been a growing recognition of the interplay between military security and other sectors, such as environmental and economic security.\nC. The focus on military security in security studies has been consistent, but the methods of achieving it have shifted from traditional warfare to cyber warfare.\nD. During the Cold War most security analysts agreed that military security should be the focus of security studies; as a result, there was not much discussion about what security entailed, other than the military sector. Following this period security studies have been broadened to include the wider range of sectors that we see today, including environmental and political security.\nE. Military security has emerged since the Cold War as the dominant sector within security analysis; both scholars and practitioners recognise the paramount importance of pursuing military security, based on the idea that military capabilities pose the greatest threat to human and state survival.\nF. Post-Cold War, security studies have shifted their focus entirely to environmental and economic security, neglecting military security.\nG. Military security has remained the sole focus of security studies throughout the 20th century, with no consideration given to other sectors such as environmental or economic security.\nH. Security studies has always favoured a wide range of subjects when considering the field of security. Different types of security, most notably of human security and economic security, have enjoyed a great deal of attention in traditional security studies, alongside military security. After the Cold War this approach was broadened to include other types of security such as environmental and personal security.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-other-g00520",
+  "desc": "MMLU-Pro test riga 520 cat=other (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Secretions of Cowper's gland fluid at the tip of the penis are first evident:\n\nA. during vasocongestion\nB. prior to the refractory period\nC. during the resolution phase\nD. immediately after orgasm\nE. during the excitement phase\nF. during the plateau phase\nG. prior to vasocongestion\nH. immediately before orgasm\nI. following orgasm\nJ. following the refractory period\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-other-g00530",
+  "desc": "MMLU-Pro test riga 530 cat=other (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In 1987 during Iran Contra what percent of Americans believe Reagan was witholding information?\n\nA. 60%\nB. 75%\nC. 80%\nD. 45%\nE. 90%\nF. 2%\nG. 10%\nH. 35%\nI. 50%\nJ. 25%\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-other-g00540",
+  "desc": "MMLU-Pro test riga 540 cat=other (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following best describes the situation after the price is raised on a product that has an inelastic demand?\n\nA. Consumers will start to demand more of the product.\nB. The price of complementary goods will increase.\nC. Total revenue will increase.\nD. The product will no longer be in demand.\nE. Total revenue will not change.\nF. The quantity demanded will increase.\nG. The quantity demanded will drastically decrease.\nH. The quantity demanded will not change.\nI. Total revenue will decrease.\nJ. The price of substitute goods will decrease.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-other-g00550",
+  "desc": "MMLU-Pro test riga 550 cat=other (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How many cups of coffee were consumed in the United States in the past week (as of 2013)?\n\nA. 9 billion cups per week\nB. 3 billion cups per week\nC. 10 billion cups per week\nD. 2 billion cups per week\nE. 6 billion cups per week\nF. 300 million cups per week\nG. 500 million cups per week\nH. 4 billion cups per week\nI. 1 billion cups per week\nJ. 5 billion cups per week\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-other-g00560",
+  "desc": "MMLU-Pro test riga 560 cat=other (gold J)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A company has income after tax of $5.4 million, interest expense of $1 million for the year, depreciation expense of $1 million, and a 40% tax rate. What is the company’s times-interest-earned ratio?\n\nA. 11.4\nB. 12\nC. 8.4\nD. 6.4\nE. 12.4\nF. 15\nG. 7.4\nH. 5.4\nI. 9\nJ. 10\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "J"
+  }
+ },
+ {
+  "id": "know-other-g00570",
+  "desc": "MMLU-Pro test riga 570 cat=other (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The president's principal civilian adviser on the military is the\n\nA. secretary of the treasury.\nB. chief of staff.\nC. secretary of defense.\nD. secretary of state.\nE. attorney general.\nF. secretary of veterans affairs.\nG. secretary of homeland security.\nH. vice president.\nI. national security adviser.\nJ. director of the CIA.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-other-g00580",
+  "desc": "MMLU-Pro test riga 580 cat=other (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ruled unconstitutional in 1983, the legislative veto had allowed\n\nA. the Supreme Court to veto legislation passed by Congress\nB. the president to nullify decisions made by the Supreme Court\nC. federal district courts to overturn legislation\nD. state governments to veto federal laws\nE. the executive branch to nullify actions taken by Congress\nF. Congress to nullify resolutions approved by the executive branch\nG. state courts to overturn federal legislation\nH. Congress to overturn Supreme Court decisions\nI. the president to veto state laws\nJ. the executive branch to veto legislation approved by Congress\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-other-g00590",
+  "desc": "MMLU-Pro test riga 590 cat=other (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Marx said that the development of the labour movement through factory-based production would turn the working class into:\n\nA. a class for itself\nB. a self-sustaining class\nC. a revolutionary class\nD. a capitalist class\nE. a subservient class\nF. an oppressed class\nG. a class by itself\nH. a class in itself\nI. a proletariat class\nJ. a ruling class\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-health-g00600",
+  "desc": "MMLU-Pro test riga 600 cat=health (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following is not a function of vitamin A\n\nA. Synthesis of the blood clotting proteins\nB. Prevention of bone loss\nC. Regulation of gene expression and cell differentiation\nD. Boosting immune system function\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-health-g00610",
+  "desc": "MMLU-Pro test riga 610 cat=health (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The descending loop of Henle of the nephron of the kidney is permeable to which of the following substances?\n\nA. H+\nB. Ca2+\nC. Protein\nD. Mg2+\nE. Glucose\nF. H2O\nG. Na+\nH. K+\nI. Cl-\nJ. Urea\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-health-g00620",
+  "desc": "MMLU-Pro test riga 620 cat=health (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following has NOT been shown to be an effective treatment for depression in older adults?\n\nA. Anti-depressant drugs\nB. Mental stimulation\nC. Exposure to cold temperatures\nD. Aromatherapy\nE. Rigorous exercise\nF. Increased caffeine intake\nG. High sugar diet\nH. Life review\nI. Hypnosis\nJ. Acupuncture\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-health-g00630",
+  "desc": "MMLU-Pro test riga 630 cat=health (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A 17-year-old girl is brought to the emergency department 15 minutes after being stung by a bee. She has mild lightheadedness but no difficulty swallowing. Her temperature is 37.1°C (98.8°F), pulse is 100/min, respirations are 30/min, and blood pressure is 115/70 mm Hg. Physical examination shows no urticaria. Bilateral wheezing is heard on auscultation of the chest. Which of the following types of drugs is the most appropriate pharmacotherapy for this patient?\n\nA. α1-Adrenergic antagonist\nB. α1-Adrenergic agonist\nC. Non-selective β-Adrenergic antagonist\nD. β1-Adrenergic agonist\nE. β2-Adrenergic antagonist\nF. α2-Adrenergic antagonist\nG. β2-Adrenergic agonist\nH. Non-selective β-Adrenergic agonist\nI. α2-Adrenergic agonist\nJ. β1-Adrenergic antagonist\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-health-g00640",
+  "desc": "MMLU-Pro test riga 640 cat=health (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A 22-year-old woman comes to the emergency department because of a 5-day history of sore throat and fever. During the past 3 days, she also has noticed a change in her voice and has had increased pain with swallowing. She has been taking acetaminophen since her symptoms began. Medical history is unremarkable and she takes no routine medications. Vital signs are temperature 40.0°C (104.0°F), pulse 130/min, respirations 18/min, and blood pressure 102/66 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Examination of the oropharynx shows erythema, edema, and anterior displacement of the right side of the soft palate. The uvula is deviated to the left. There is a white exudate on the right tonsil. Trismus is noted. Palpation of the neck discloses enlarged, tender, mobile anterior cervical lymph nodes. In addition to antibiotic therapy, which of the following is the most appropriate management?\n\nA. Oral antifungal therapy\nB. Oral pain reliever therapy\nC. Tranquilizer therapy\nD. Oral nystatin therapy\nE. Intravenous antiviral therapy\nF. Inhaled corticosteroid therapy\nG. Incision and drainage\nH. Antacid therapy\nI. Salt water gargle\nJ. Intravenous methylprednisolone therapy\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-health-g00650",
+  "desc": "MMLU-Pro test riga 650 cat=health (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following statements about glucose metabolism is correct?\n\nA. The end-product of glycolysis in all cells is glucose\nB. Glycolysis doesn't require any enzymes\nC. In glycolysis, glucose is cleaved into two three-carbon products\nD. Glucose metabolism only occurs in the presence of oxygen\nE. In glycolysis, glucose is converted into two molecules of fructose\nF. Glycolysis requires ATP only\nG. Glucagon increases the rate of glycolysis\nH. Glycolysis requires NADP+\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-economic-g00660",
+  "desc": "MMLU-Pro test riga 660 cat=economics (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following would be classified under C when calculating GDP?\n\nA. The purchase of a new car by a car rental company\nB. The purchase of a new construction crane by a construction company\nC. A company buying a new office building\nD. A homeowner mowing her own lawn\nE. Flour purchased by a baker to make donuts\nF. The purchase of new computer software by an accounting firm\nG. $50.00 spent eating out at a restaurant\nH. A barber cutting his own hair\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-economic-g00670",
+  "desc": "MMLU-Pro test riga 670 cat=economics (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which of the following statements is true for a firm in a perfectly competitive industry?\n\nA. Average revenue equals marginal revenue.\nB. Marginal revenue is always increasing.\nC. Average revenue is always negative.\nD. Marginal revenue equals total revenue.\nE. Average revenue is initially negative and then becomes positive.\nF. Marginal revenue is decreasing.\nG. Total revenue always decreases.\nH. Total revenue increases and then decreases.\nI. Total revenue equals average revenue.\nJ. Marginal revenue is initially positive and then becomes negative.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-economic-g00680",
+  "desc": "MMLU-Pro test riga 680 cat=economics (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why do economists make seasonal adjustmentsin economic data before trying to isolate long-term trends?\n\nA. To differentiate between urban and rural economic activity\nB. To calculate economic growth\nC. To understand consumer behavior\nD. To gain a more accurate picture of the actual trend\nE. To adjust for variations in weather patterns\nF. To account for short-term market fluctuations\nG. To predict future economic situations\nH. To prepare for upcoming financial crises\nI. To correct for data collection errors\nJ. To align with fiscal policy changes\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-economic-g00690",
+  "desc": "MMLU-Pro test riga 690 cat=economics (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is Market Socialism?\n\nA. An economic system incorporating features of capitalistic markets and socialist planning, characterized by state ownership of land and capital, state-determined investment, market-set wages, and some income redistribution.\nB. A system where the market dictates all aspects of the economy, including social welfare and public goods provision\nC. An economic system characterized by complete state ownership of all industries, with prices and production centrally planned\nD. A purely capitalistic system\nE. A theoretical model where private individuals own resources and engage in voluntary exchanges, but profits are redistributed by the state\nF. A mixed economic system with equal distribution of personal wealth regardless of individual contribution or market dynamics\nG. An economic system where the government solely determines production, investment, and prices without any market influence\nH. A system with no state intervention\nI. A system where only the private sector determines investment\nJ. A form of socialism with worker-managed firms competing in free markets without any government intervention\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-math-g00700",
+  "desc": "MMLU-Pro test riga 700 cat=math (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "5.6-9. In Example 5.6-4, compute $P(1.7 \\leq Y \\leq 3.2)$ with $n=4$ and compare your answer with the normal approximation of this probability.\n\nA. $0.7254$\nB. $0.6749$\nC. $0.6182$\nD. $0.7035$\nE. $0.7891$\nF. $0.9524$\nG. $0.5918$\nH. $0.4876$\nI. $0.5603$\nJ. $0.8421$\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-math-g00710",
+  "desc": "MMLU-Pro test riga 710 cat=math (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Find the maximum possible order for some element of Z_8 x Z_10 x Z_24.\n\nA. 12\nB. 360\nC. 60\nD. 8\nE. 72\nF. 120\nG. 24\nH. 30\nI. 240\nJ. 480\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-math-g00720",
+  "desc": "MMLU-Pro test riga 720 cat=math (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A manufacturer of ready-bake cake mixes is interested in designing an experiment to test the effects of four different temperature levels (300, 325, 350, and 375F), two different types of pans (glass and metal), and three different types of ovens (gas, electric, and microwave) on the texture of its cakes, in all combinations. Which of the following below is the best description of the design of the necessary experiment?\n\nA. A randomized block design, blocked on temperature and type of pan, with 12 treatment groups\nB. A completely randomized design with 6 treatment groups\nC. A randomized block design, blocked on type of oven, with 24 treatment groups\nD. A randomized block design, blocked on temperature, with six treatment groups\nE. A completely randomized design with 18 treatment groups\nF. A randomized block design, blocked on type of oven, with 12 treatment groups\nG. A completely randomized design with 24 treatment groups\nH. A randomized block design, blocked on type of pan, with 12 treatment groups\nI. A completely randomized design with 12 treatment groups\nJ. A completely randomized design with nine treatment groups\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-math-g00730",
+  "desc": "MMLU-Pro test riga 730 cat=math (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The financial aid office at a state university conducts a study to determine the total student costs per semester. All students are charged $4500 for tuition. The mean cost for books is $350 with a standard deviation of $65. The mean outlay for room and board is $2800 with a standard deviation of $380. The mean personal expenditure is $675 with a standard deviation of $125. Assuming independence among categories, what is the standard deviation of the total student costs?\n\nA. $700\nB. $24\nC. $405\nD. $190\nE. $510\nF. $570\nG. $320\nH. $91\nI. $800\nJ. $635\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-math-g00740",
+  "desc": "MMLU-Pro test riga 740 cat=math (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "At West Elementary School, there are 20 more girls than boys. If there are 180 girls, how can you find the number of boys?\n\nA. divide 20 by 180\nB. add 180 to 20\nC. multiply 180 by 20\nD. multiply 180 by 2\nE. divide 180 by 20\nF. subtract 20 from 20\nG. add 20 to 180\nH. subtract 20 from 180\nI. multiply 20 by 180\nJ. subtract 180 from 20\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-math-g00750",
+  "desc": "MMLU-Pro test riga 750 cat=math (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The lowest point on Earth is the bottom of the Mariana Trench at a depth of 35,840 feet below sea level. The highest point on Earth is the summit of Mt. Everest at a height of 29,028 feet above sea level. Which of the following is the best estimate of the distance between the lowest and highest points on Earth?\n\nA. 75,000 feet\nB. 65,000 feet\nC. 55,000 feet\nD. 60,000 feet\nE. 7,000 feet\nF. 64,000 feet\nG. 70,000 feet\nH. 50,000 feet\nI. 6,000 feet\nJ. 80,000 feet\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-math-g00760",
+  "desc": "MMLU-Pro test riga 760 cat=math (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "As punishment for bad behavior during recess, Mrs. Busywork asked her class to multiply 10 by $\\frac{1}{3}$ five times. John, however, notices that it is possible to multiply 10 by a single fraction and still get the same answer as the other students. What is this single fraction?\n\nA. \\frac{1}{243}\nB. \\frac{1}{2}\nC. \\frac{1}{729}\nD. \\frac{1}{100}\nE. \\frac{1}{3}\nF. \\frac{1}{27}\nG. \\frac{1}{68}\nH. \\frac{1}{64}\nI. \\frac{1}{125}\nJ. \\frac{1}{81}\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-math-g00770",
+  "desc": "MMLU-Pro test riga 770 cat=math (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Evaluate $\\log_8 2$.\n\nA. \\frac{1}{3}\nB. \\frac{2}{3}\nC. 8\nD. 3\nE. \\frac{1}{2}\nF. 2\nG. 0\nH. \\frac{1}{4}\nI. 1\nJ. 4\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-math-g00780",
+  "desc": "MMLU-Pro test riga 780 cat=math (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "suppose F(x,y,z)=0. What is $\\frac{\\partial x}{\\partial y} \\frac{\\partial y}{\\partial z} \\frac{\\partial z}{\\partial x}$?\n\nA. -2.0\nB. 2.0\nC. -0.5\nD. 0\nE. 1.5\nF. 1.0\nG. Undefined\nH. -1.0\nI. 0.5\nJ. 3.0\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-math-g00790",
+  "desc": "MMLU-Pro test riga 790 cat=math (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In year N, the 300th day of the year is a Tuesday. In year N + 1, the 200th day is also a Tuesday. Suppose Monday is the 1-th day of the week, on which day of the week did the 100th day of the year N - 1 occur? Return a numeric between 1 and 7.\n\nA. 1\nB. 5\nC. 1 (again, to introduce some redundancy)\nD. 5 (again, as a distractor)\nE. 6\nF. 4\nG. 7\nH. 3\nI. 2\nJ. 2 (again, to introduce some redundancy)\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-math-g00800",
+  "desc": "MMLU-Pro test riga 800 cat=math (gold H)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Identify a solution for the equation 5x − 5 = −10 from the given numbers.\n\nA. -2\nB. -5\nC. −4\nD. 0\nE. 2\nF. 1\nG. −6\nH. −1\nI. -7\nJ. −3\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "H"
+  }
+ },
+ {
+  "id": "know-math-g00810",
+  "desc": "MMLU-Pro test riga 810 cat=math (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Add. 46,911 + 653,092\n\nA. 700,013\nB. 913,203\nC. 700,003\nD. 710,003\nE. 700,103\nF. 600,003\nG. 693,903\nH. 699,903\nI. 790,003\nJ. 1,122,202\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-math-g00820",
+  "desc": "MMLU-Pro test riga 820 cat=math (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "S(n) is a statement about positive integers n such that whenever S(k) is true, S(k + 1) must also be true. Furthermore, there exists some positive integer n0 such that S(n0) is not true. Of the following, which is the strongest conclusion that can be drawn?\n\nA. S(n) is not true for any n = n0\nB. S(n) is not true for any n <= n0\nC. S(n) is not true for any n > n0\nD. S(n) is not true for any n < n0\nE. S(n0 - 2) is not true.\nF. S(n) is not true for any n >= n0\nG. S(n) is not true for any n != n0\nH. S(n0 + 2) is not true.\nI. S(n0 - 1) is not true.\nJ. S(n0 + 1) is not true.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-math-g00830",
+  "desc": "MMLU-Pro test riga 830 cat=math (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A bird is lost in a 3 by 3 by 3 cubical maze. The bird flies from room to room going to adjoining rooms with equal probability through each of the walls. To be specific, the corner rooms have 3 exits. What is the entropy rate of this random walk? Use base 2 logarithm and return the entropy rate in bits.\n\nA. 1.95\nB. 2.03\nC. 1.85\nD. 2.25\nE. 2.10\nF. 1.75\nG. 1.50\nH. 1.65\nI. 2.15\nJ. 2.50\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-math-g00840",
+  "desc": "MMLU-Pro test riga 840 cat=math (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Find $\\int_{0}^{\\sqrt{3}} \\frac{dx}{1+x^2}$.\n\nA. 2.0944\nB. 1.7321\nC. 1.0472\nD. 2.4495\nE. 2.3562\nF. 0.7854\nG. 1.5708\nH. 3.1416\nI. 0.9553\nJ. 0.5236\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-math-g00850",
+  "desc": "MMLU-Pro test riga 850 cat=math (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "5.4-19. A doorman at a hotel is trying to get three taxicabs for three different couples. The arrival of empty cabs has an exponential distribution with mean 2 minutes. Assuming independence, what is the probability that the doorman will get all three couples taken care of within 6 minutes?\n\nA. $0.7234$\nB. $0.5768$\nC. $0.5012$\nD. $0.6523$\nE. $0.3894$\nF. $0.6981$\nG. $0.9142$\nH. $0.8413$\nI. $0.4321$\nJ. $0.3215$\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-physics-g00860",
+  "desc": "MMLU-Pro test riga 860 cat=physics (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does the greenhouse effect work?\n\nA. Ozone absorbs infrared light from the Sun and then re-emits it, heating the atmosphere and the surface.\nB. Greenhouse gases absorb ultraviolet light from the Sun which then heats the atmosphere and the surface.\nC. Ozone transmits visible light allowing it to heat the surface but then absorbs most of the infrared heat trapping the heat near the surface.\nD. Greenhouse gases absorb visible light and prevent it from heating the surface, but allow infrared light from Earth to escape into space.\nE. Greenhouse gases absorb X-rays and ultraviolet light from the Sun which then heat the atmosphere and the surface.\nF. Greenhouse gases transmit visible light allowing it to heat the surface but then absorb infrared light from Earth trapping the heat near the surface.\nG. Ozone absorbs visible light, preventing it from heating the surface and then emits infrared heat into space.\nH. Greenhouse gases absorb infrared light from the Sun which then heats the atmosphere and the surface.\nI. Greenhouse gases absorb all light from the Sun, causing the atmosphere and the surface to heat up.\nJ. Ozone transmits visible light allowing it to heat the surface but then emits most of the infrared heat into space.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-physics-g00870",
+  "desc": "MMLU-Pro test riga 870 cat=physics (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A muscle fiber contracts by $3.5 \\mathrm{~cm}$ and in doing so lifts a weight. Calculate the work performed by the fiber. Assume the muscle fiber obeys Hooke's law $F=-k x$ with a force constant $k$ of $750 . \\mathrm{N} \\mathrm{m}^{-1}$.\n\nA. 0.25 $\\mathrm{~J}$\nB. 0.46$\\mathrm{~J}$\nC. 0.85 J\nD. 0.52 J\nE. 1.00 J\nF. 0.30 J\nG. 0.75 $\\mathrm{~J}$\nH. 0.90 J\nI. 0.60 $\\mathrm{~J}$\nJ. 0.65 J\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-physics-g00880",
+  "desc": "MMLU-Pro test riga 880 cat=physics (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the illumination 5 feet from a 75 candlepower lamp?\n\nA. 5 foot-candles\nB. 1 foot-candle\nC. 50 foot-candles\nD. 15 foot-candles\nE. 20 foot-candles\nF. 30 foot-candles\nG. 3 foot-candles\nH. 8 foot-candles\nI. 75 foot-candles\nJ. 10 foot-candles\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-physics-g00890",
+  "desc": "MMLU-Pro test riga 890 cat=physics (gold J)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Two electrons A and B have speeds of 0.90c and 0.80c, respectively. Find their relative speeds (a) if they are moving in the same direction and (b) if they are moving in opposite directions.\n\nA. 0.05c and 1.60c\nB. 0.25c and 1.40c\nC. 0.90c and 0.80c\nD. 0.50c and 1.50c\nE. 0.95c and 0.85c\nF. 0.45c and 1.65c\nG. 0.70c and 1.20c\nH. 0.10c and 1.70c\nI. 0.15c and 1.75c\nJ. 0.36c and 0.99c\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "J"
+  }
+ },
+ {
+  "id": "know-physics-g00900",
+  "desc": "MMLU-Pro test riga 900 cat=physics (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the Cassini division of Saturn's rings?\n\nA. a cluster of small moonlets within the ring system\nB. the outermost ring of Saturn, composed of ice and rock particles\nC. the widest ring of Saturn located between two large ring gaps\nD. a large gap visible from Earth produced by an orbital resonance with the moon Mimas\nE. a dark ring visible from Earth composed of dark dusty particles\nF. a bright ring formed by a concentration of icy particles in Saturn's magnetic field\nG. a small gap in the ring system caused by the moon Titan's gravitational influence\nH. a narrow band of ringlets located outside the A Ring\nI. the most opaque ring of Saturn made of highly reflective ice particles\nJ. a region of the ring system that's unaffected by Saturn's gravitational pull\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-physics-g00910",
+  "desc": "MMLU-Pro test riga 910 cat=physics (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is\n\nA. 2.5 V\nB. 1.5 V\nC. 0.5 V\nD. 15 V\nE. 0.04 V\nF. 0.1 V\nG. 10 V\nH. 0.2 V\nI. 5 V\nJ. 20 V\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-physics-g00920",
+  "desc": "MMLU-Pro test riga 920 cat=physics (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Consider a collection of molecules where each molecule has two nondegenerate energy levels that are separated by $6000 . \\mathrm{cm}^{-1}$. Measurement of the level populations demonstrates that there are exactly 8 times more molecules in the ground state than in the upper state. What is the temperature of the collection?\n\nA. 4500 $\\mathrm{~K}$\nB. 2000 $\\mathrm{~K}$\nC. 3500 $\\mathrm{~K}$\nD. 2500 $\\mathrm{~K}$\nE. 5000 $\\mathrm{~K}$\nF. 4152 $\\mathrm{~K}$\nG. 3000 $\\mathrm{~K}$\nH. 7500 $\\mathrm{~K}$\nI. 6000 $\\mathrm{~K}$\nJ. 1000 $\\mathrm{~K}$\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-physics-g00930",
+  "desc": "MMLU-Pro test riga 930 cat=physics (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "The dew point (the temperature at which the water vapor in a given sample of air becomes saturated and condensation be-comes possible) of a mass of air at 15°C is 10°C. Calculate the relative humidity and the mass of 1 liter of the moist air if the barometric height is 76 cm of mercury. The gram- molecular weight of air is 28.9 g and the saturated aqueous vapor pressures at 10°C and 15°C are 9.2 mm of mercury and 12.8 mm of mercury, respectively.\n\nA. Relative Humidity: 68%, Mass of 1 liter moist air: 1.3 g\nB. Relative Humidity: 78%, Mass of 1 liter moist air: 1.28 g\nC. Relative Humidity: 82%, Mass of 1 liter moist air: 1.22 g\nD. Relative Humidity: 71.9%, Mass of 1 liter moist air: 1.2346 g\nE. Relative Humidity: 80%, Mass of 1 liter moist air: 1.25 g\nF. Relative Humidity: 70%, Mass of 1 liter moist air: 1.5 g\nG. Relative Humidity: 65%, Mass of 1 liter moist air: 1.2 g\nH. Relative Humidity: 67%, Mass of 1 liter moist air: 1.35 g\nI. Relative Humidity: 72.5%, Mass of 1 liter moist air: 1.19 g\nJ. Relative Humidity: 75%, Mass of 1 liter moist air: 1.1 g\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-physics-g00940",
+  "desc": "MMLU-Pro test riga 940 cat=physics (gold J)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A 10 kg mass resting on a table is attached to a steel wire 5 m longwhich hangs from a hook in the ceiling.If the table is removed, the wire is momentarily stretched and the mass commences to oscillate up and down. Calculate the frequency of the oscillation if the cross-sectional area of the wire is 1 sq mm and the value of Young's Modulus is taken to be 19 × 10^11 dynes/cm^2.\n\nA. 2 vib/s\nB. 20 vib/s\nC. 18 vib/s\nD. 5 vib/s\nE. 30 vib/s\nF. 8 vib/s\nG. 12 vib/s\nH. 25 vib/s\nI. 15 vib/s\nJ. 10 vib/s\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "J"
+  }
+ },
+ {
+  "id": "know-physics-g00950",
+  "desc": "MMLU-Pro test riga 950 cat=physics (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In order to determine their density, drops of blood are placed in a mixture ofxyleneof density 0.867 g\\bulletcm^-3, and bromobenzene of density 1.497 g\\bulletcm^-3, the mixture being altered until the drops do not rise or sink. The mixture then contains 72% ofxyleneand 28% ofbromobenzeneby volume. What is the density of the blood?\n\nA. 1.100 g/cm^3\nB. 1.200 g/cm^3\nC. 0.995 g/cm^3\nD. 0.72 g\bulletcm^-3\nE. 0.867 g\bulletcm^-3\nF. 1.0434 g\bulletcm^-3\nG. 1.350 g/cm^3\nH. 1.065 g/cm^3\nI. 1.497 g\bulletcm^-3\nJ. 0.925 g/cm^3\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ },
+ {
+  "id": "know-physics-g00960",
+  "desc": "MMLU-Pro test riga 960 cat=physics (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In a spring-block oscillator, the maximum speed of the block is\n\nA. proportional to the square of amplitude\nB. not related to the amplitude\nC. proportional to amplitude\nD. inversely proportional to amplitude\nE. proportional to the cube root of amplitude\nF. inversely proportional to the square of amplitude\nG. proportional to the square root of amplitude\nH. proportional to the cube of amplitude\nI. inversely proportional to the cube of amplitude\nJ. inversely proportional to the square root of amplitude\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-physics-g00970",
+  "desc": "MMLU-Pro test riga 970 cat=physics (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "According to Hooke’s law, if you hang by a tree branch and note how much it bends, then hanging with twice the weight produces\n\nA. three times the bend.\nB. twice the bend.\nC. four times the bend if the branch doesn’t break.\nD. no bend at all.\nE. a bend that is unpredictable.\nF. half the bend.\nG. a bend that is proportional to the square root of the weight.\nH. 4 times the bend.\nI. a bend that decreases with increased weight.\nJ. the same bend if the branch doesn’t break.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-physics-g00980",
+  "desc": "MMLU-Pro test riga 980 cat=physics (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Compute the mean molecular speed v in the heavy gas radon (Rn) in m/s\n\nA. 210.0\nB. 167.0\nC. 150.0\nD. 180.0\nE. 140.0\nF. 130.0\nG. 220.0\nH. 190.0\nI. 200.0\nJ. 175.0\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-physics-g00990",
+  "desc": "MMLU-Pro test riga 990 cat=physics (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Suppose a hologram is made with light of wavelength 600 nm (orange) and then viewed with light of wavelength 500 nm (green) . How will the images differ from those that would be formed with the orange light?\n\nA. The reconstructed image distance = (3 / 2) the object distance\nB. the reconstructed image distance = (6 / 5) the object distance\nC. The reconstructed image distance = (4 / 5) the object distance\nD. the reconstructed image distance = 2 times the object distance\nE. the reconstructed image distance = the object distance\nF. the reconstructed image distance = (5 / 6) the object distance\nG. The reconstructed image distance = 3 times the object distance\nH. The reconstructed image distance is the same as when viewed with orange light\nI. The reconstructed image distance = (5 / 4) the object distance\nJ. The reconstructed image distance = (2 / 3) the object distance\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-philosop-g01000",
+  "desc": "MMLU-Pro test riga 1000 cat=philosophy (gold E)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Use the following key to translate the given formula of PL to natural, English sentences.\nA: Marina reads a Percy Jackson book.\nB: Izzy plays Minecraft.\nC: Emily stops working.\nD: Russell makes dinner.\nE: Ashleigh stops by.\n~(A ⊃ B) • (B ⊃ ~E)\n\nA. It's not true that Marina reading a Percy Jackson book causes Izzy to play Minecraft, but it is true that if Izzy plays Minecraft, Ashleigh won't stop by.\nB. It's not true that Marina reads a Percy Jackson book only when Izzy plays Minecraft, but Izzy plays Minecraft only when Ashleigh stops by.\nC. Marina's reading a Percy Jackson book has no effect on whether Izzy plays Minecraft, but if Izzy does play Minecraft, Ashleigh will not stop by.\nD. If Marina reads a Percy Jackson book, then Izzy doesn't play Minecraft, but if Izzy does play Minecraft, Ashleigh won't stop by.\nE. It's not the case that Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, but Izzy's playing Minecraft does entail that Ashleigh doesn't stop by.\nF. Marina's reading a Percy Jackson book does not entail that Izzy plays Minecraft, but Izzy plays Minecraft provided that Ashleigh doesn't stop by.\nG. If Marina doesn't read a Percy Jackson book, then Izzy doesn't play Minecraft, and Izzy's playing Minecraft means Ashleigh does stop by.\nH. Marina reading a Percy Jackson book doesn't entail Izzy playing Minecraft, but if Izzy doesn't play Minecraft, Ashleigh stops by.\nI. Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, and if Izzy plays Minecraft, Ashleigh stops by.\nJ. If Marina doesn't read a Percy Jackson book, then Izzy plays Minecraft, which entails that Ashleigh doesn't stop by.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "E"
+  }
+ },
+ {
+  "id": "know-philosop-g01010",
+  "desc": "MMLU-Pro test riga 1010 cat=philosophy (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In Corvino's reading of Aquinas, \"unnatural\" sexual acts are those that are\n\nA. performed outside of marriage\nB. non-consensual.\nC. practiced among adolescents\nD. not leading to emotional fulfillment\nE. not accepted by societal norms\nF. deliberately pro-creative.\nG. involving multiple partners\nH. uncommonly practiced among adults.\nI. deliberately non-procreative.\nJ. not endorsed by religious institutions\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-philosop-g01020",
+  "desc": "MMLU-Pro test riga 1020 cat=philosophy (gold B)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Ghosa, Apala and Lopamurda, all named in the early Vedas, are which of the following?\n\nA. Female dancers\nB. Female poets\nC. Female goddesses\nD. Female rulers\nE. Female artisans\nF. Female physicians\nG. Female princesses\nH. Female saints\nI. Female warriors\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "B"
+  }
+ },
+ {
+  "id": "know-philosop-g01030",
+  "desc": "MMLU-Pro test riga 1030 cat=philosophy (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does Stevenson respond to the objection that his theory does not account for the kind of goodness that is objective and is known a priori?\n\nA. He claims he does not understand such a property.\nB. He claims that his theory is still in the process of development.\nC. None of the above.\nD. He claims to have proven that such a property does not exist.\nE. He claims that the objection is irrelevant to his theory.\nF. He claims that such a property is subjective, not objective.\nG. He claims that the objection is based on a misunderstanding.\nH. He claims to have offered an account of just such a property.\nI. He does not respond to the objection.\nJ. He claims that his theory does account for this kind of goodness.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-philosop-g01040",
+  "desc": "MMLU-Pro test riga 1040 cat=philosophy (gold I)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\n(O ≡ P) ∨ P / P ∨ ~O\n\nA. Invalid. Counterexample when O is true and P is true\nB. Invalid. Counterexample when O and P are false\nC. Invalid. Counterexample when P is false and O is false\nD. Invalid. Counterexample when both O and P are simultaneously true and false\nE. Invalid. Counterexample when O and P are true\nF. Invalid. Counterexample when O is true and P is false\nG. Invalid. Counterexample when P is false and O is true\nH. Invalid. Counterexample when P is true and O is false\nI. Valid\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "I"
+  }
+ },
+ {
+  "id": "know-philosop-g01050",
+  "desc": "MMLU-Pro test riga 1050 cat=philosophy (gold G)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Papadaki thinks that in cases where partners in a relationship mutually deny each other's humanity that\n\nA. the context of the relationship is irrelevant in determining sexual objectification.\nB. sexual objectification occurs.\nC. the context of the relationship will determine whether or not sexual objectification occurred.\nD. sexual objectification is only valid in a non-mutual context.\nE. only physical abuse qualifies as sexual objectification.\nF. both partners are incapable of sexually objectifying each other.\nG. there is no straightforward answer to the question of whether or not sexual objectification occurs.\nH. sexual objectification does not occur.\nI. the partner who denies the other's humanity is always the one who sexually objectifies.\nJ. neither partner is capable of sexual objectification.\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "G"
+  }
+ },
+ {
+  "id": "know-philosop-g01060",
+  "desc": "MMLU-Pro test riga 1060 cat=philosophy (gold C)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "According to Kant, laws of nature are laws according to which __________, and laws of freedom are laws according to which __________.\n\nA. nothing will happen; everything ought to happen\nB. everything ought to happen; everything ought to happen\nC. everything will happen; everything ought to happen\nD. everything ought to happen; everything will happen\nE. nothing will happen; everything will happen\nF. nothing will happen; nothing will happen\nG. everything will happen; everything will happen\nH. everything ought to happen; nothing will happen\nI. everything will happen; nothing will happen\nJ. everything ought to happen; nothing ought to happen\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "C"
+  }
+ },
+ {
+  "id": "know-engineer-g01070",
+  "desc": "MMLU-Pro test riga 1070 cat=engineering (gold A)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Calculate the entropy change for (a) H_2O (s, - 20°C, 1atm) \\rightarrow H_2O (s, 0°C, 1atm) (b) H_2O (s, - 20°C, 1atm) \\rightarrow H_2O (1, 20°C, 1atm) Assume C_p (H_2O, 1) = 18 cal deg^-1 mole^-1, C_p (H_2O, s) = 9 cal deg^-1 mole^-1 and\\DeltaH_fusion= 1440 cal deg^-1 mole^-1, andalso that the heat capacities are independent of temperature.\n\nA. 0.68eu/mole for (a) and 7.22eu for (b)\nB. 1.27eu/mole for (a) and 7.22eu for (b)\nC. 0.68eu/mole for (a) and 5.27eu for (b)\nD. 1.27eu/mole for (a) and 5.27eu for (b)\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "A"
+  }
+ },
+ {
+  "id": "know-engineer-g01080",
+  "desc": "MMLU-Pro test riga 1080 cat=engineering (gold D)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Determine the maximum discharge of water at 32°F that may be carried by a 3-in venturimeter, which has a coefficient of velocity of 0.95 without cavitation when the inlet pressure is 24 psia.\n\nA. 0.62\nB. 0.5\nC. 0.75\nD. 0.7163\nE. 0.92\nF. 0.85\nG. 0.8\nH. 0.9\nI. 0.65\nJ. 1.0\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "D"
+  }
+ },
+ {
+  "id": "know-engineer-g01090",
+  "desc": "MMLU-Pro test riga 1090 cat=engineering (gold F)",
+  "temperature": 0.0,
+  "max_tokens": 600,
+  "messages": [
+   {
+    "role": "user",
+    "content": "(i) (a) A triplex lap-wound armature is used in a 14-pole machine with fourteen brush sets, each spanning three commutator bars. Calculate the number of paths in the armature. (b) Repeat (a) for a triplex wave-wound armature having two such brush sets and 14 poles. (ii) Calculate the generated emf in each of the above problems if the flux per pole is 4.2 × 10^6 lines, the generator speed is 60 rpm, and there are 420 coils on the armature, each coil having 20 turns.\n\nA. 35 paths; 5 paths; 200 V; 1500 V\nB. 50 paths; 3 paths; 245 V; 1750 V\nC. 44 paths; 12 paths; 210 V; 1550 V\nD. 38 paths; 10 paths; 225 V; 1650 V\nE. 48 paths; 4 paths; 260 V; 1900 V\nF. 42 paths; 6 paths; 235.2 V; 1646.4 V\nG. 36 paths; 9 paths; 220 V; 1600 V\nH. 34 paths; 11 paths; 230 V; 1625 V\nI. 40 paths; 7 paths; 240 V; 1700 V\nJ. 45 paths; 8 paths; 250 V; 1800 V\n\nRispondi SOLO con la lettera della opzione corretta."
+   }
+  ],
+  "grader": {
+   "type": "choice",
+   "gold": "F"
+  }
+ }
+]

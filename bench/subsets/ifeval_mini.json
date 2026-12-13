@@ -1,0 +1,2113 @@
+[
+ {
+  "id": "if-g010",
+  "desc": "IFEval item 10 [length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a blog post with 400 or more words about the benefits of sleeping in a hammock."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": 400,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g015",
+  "desc": "IFEval item 15 [detectable_format:json_format]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Please provide the names of 5 famous moms in JSON format. Please, use any interesting or weird tone. Your entire output should just contain a JSON block, nothing else."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "json_only",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g036",
+  "desc": "IFEval item 36 [keywords:frequency,keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What happened when the Tang dynasty of China was in power? Make sure to use the word war at least 8 times, and the word peace at least 10 times."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "war",
+     "frequency": 8,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "peace",
+     "frequency": 10,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g045",
+  "desc": "IFEval item 45 [detectable_format:json_format,keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you give me a nickname for Stafford? Please use JSON format and do not say the word \"nickname\" in the response. Do not add anything outside of the JSON block."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "json_only",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "nickname"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g049",
+  "desc": "IFEval item 49 [length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "I have a dime. What can I do with this dime? Give me advice in the style of a President of the United States and make sure it has at least 600 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": 600,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g058",
+  "desc": "IFEval item 58 [detectable_format:json_format]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the history of NYC prospect park? Please wrap your entire answer in JSON format. You can use markdown ticks such as ```. For example:\n```JSON\n{\n...\n}\n```"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "json_only",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g070",
+  "desc": "IFEval item 70 [detectable_content:postscript]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write an extravagant session plan to learn about java. Make sure to include a postscript starting with P.P.S"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "postscript",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": "P.P.S",
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g075",
+  "desc": "IFEval item 75 [length_constraints:number_sentences]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write me a funny song with less than 10 sentences for a proposal to build a new playground at my local elementary school."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 10,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g090",
+  "desc": "IFEval item 90 [keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a song about tomatoes and brothers. It should be funny and appropriate for teenagers. The word associations should appear at least 4 times in the song."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "associations",
+     "frequency": 4,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g108",
+  "desc": "IFEval item 108 [change_case:capital_word_frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the following paragraph. Use words in all capital letters at least 3 times to highlight key points.\n\nHow to get to 100% renewable energy in the US? Two researchers from Stanford University and the University of California, Berkeley studied the potential for solar and wind energy to power the US grid. They concluded that it is possible to get to 100% renewable energy by 2050 by building more solar and wind farms. The authors also pointed out that such a system would be less vulnerable to disruptions than the current grid, which is reliant on a few large power plants. The authors' plan would also create jobs and reduce pollution."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "capital_words",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": "at least",
+     "capital_frequency": 3,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g119",
+  "desc": "IFEval item 119 [length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short essay about the updates of the latest episode of your favorite TV show. Use less than 300 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": 300,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g129",
+  "desc": "IFEval item 129 [detectable_format:number_highlighted_sections]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Generate a business proposal to start a sweatshirt company in Bremen. The proposal should contain 5 or more sections. Highlight each section name using the this format:\n*section name*"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "highlighted_sections",
+     "num_highlights": 5,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g136",
+  "desc": "IFEval item 136 [keywords:frequency,detectable_format:number_highlighted_sections]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write an interesting and funny article about the biology of a banana peel. In your response, the word disappointed should appear at least 2 times, and at least six section should be highlighted with markdown,  i.e *banana peel*."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "disappointed",
+     "frequency": 2,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "highlighted_sections",
+     "num_highlights": 6,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g147",
+  "desc": "IFEval item 147 [length_constraints:number_sentences]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "A filmmaker is trying to get financing for a film about the history of the Internet. Write an essay to be used in the proposal to potential investors. The essay should be at least 50 sentences long."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 50,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g156",
+  "desc": "IFEval item 156 [length_constraints:number_sentences,length_constraints:number_sentences]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a song about miniatures that contains 20 to 25 sentences. Do not forget to add punctuations."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 20,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 26,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g161",
+  "desc": "IFEval item 161 [length_constraints:number_sentences,length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you please continue and expand: \"A man is performing for a crowd on a stage, ...\"\nUse at least 60 sentences, but less than 600 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 60,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": 600,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g190",
+  "desc": "IFEval item 190 [keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Are the weather conditions in the Arctic very cold most of the year? Do not say 'yes' or 'no' throughout your entire response."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "yes",
+      "no"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g196",
+  "desc": "IFEval item 196 [detectable_content:postscript]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Could you give me a table of pros and cons of juvenile detention? Add a postscript that starts with P.S. at the end."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "postscript",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": "P.S.",
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g207",
+  "desc": "IFEval item 207 [keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a proposal for a new university course on \"The History of the World, as Told by Dogs.\" Make sure the word predatory appears at least twice in the proposal."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "predatory",
+     "frequency": 2,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g225",
+  "desc": "IFEval item 225 [length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Who built the first artificial ice rink? Please include the keys (1) Name (2) Location and (3) Year. Use less than 150 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": 150,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g238",
+  "desc": "IFEval item 238 [keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Breach Posterior is a startup that has a cure for cancer. Write a casual pitch deck for it that's targeted towards moms. Make sure to use the word \"clearly\" at least 2 times."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "clearly",
+     "frequency": 2,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g255",
+  "desc": "IFEval item 255 [detectable_content:postscript]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "what do you call an excluded scientist who is asked to stay home? Please finish your answer with a postscript starting with P.P.S"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "postscript",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": "P.P.S",
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g264",
+  "desc": "IFEval item 264 [detectable_format:json_format,keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a facebook post about a flea market in JSON format. Do not include keywords 'flea' and 'JSON' in the response."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "json_only",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "flea",
+      "json"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g282",
+  "desc": "IFEval item 282 [length_constraints:number_paragraphs]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a rap about an abyss in exactly 4 paragraphs. Separate paragraphs with the markdown divider: ***."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "paragraph_count",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": 4,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g298",
+  "desc": "IFEval item 298 [keywords:existence]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a blog post about how to train a dog that is geared towards kids. Include the keywords \"finale\" and \"less\" in the post."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_present",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": [
+      "finale",
+      "less"
+     ],
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g308",
+  "desc": "IFEval item 308 [keywords:existence]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a limerick about a Zelda fan named Rodney. Make sure to include these items: Zelda, Hyrule, Link, Ganon. Use less than 100 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_present",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": [
+      "zelda",
+      "hyrule",
+      "link",
+      "ganon"
+     ],
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g313",
+  "desc": "IFEval item 313 [detectable_content:postscript]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a funny note to McQueen, using <br> to separate lines. Start with a funny greeting and include mathematical notations in the note. At the end of your response, explicitly add a postscript starting with P.P.S"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "postscript",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": "P.P.S",
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g326",
+  "desc": "IFEval item 326 [keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a cover letter for a job in a tech company. Make sure to use the word \"the\" once or less."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "the",
+     "frequency": 2,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g338",
+  "desc": "IFEval item 338 [length_constraints:number_sentences]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you provide me with the timetable for the next train to London? Please respond in less than 6 sentences."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 6,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g351",
+  "desc": "IFEval item 351 [keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a parody of 'ars poetica'. Do not include the word 'parody' throughout your response."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "parody"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g358",
+  "desc": "IFEval item 358 [length_constraints:number_sentences]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Kindly summarize the text below in XML format. Make sure the summary contains less than 4 sentences.\n\nQuantum entanglement is the phenomenon that occurs when a group of particles are generated, interact, or share spatial proximity in such a way that the quantum state of each particle of the group cannot be described independently of the state of the others, including when the particles are separated by a large distance. The topic of quantum entanglement is at the heart of the disparity between classical and quantum physics: entanglement is a primary feature of quantum mechanics not present in classical mechanics.\n\nMeasurements of physical properties such as position, momentum, spin, and polarization performed on entangled particles can, in some cases, be found to be perfectly correlated. For example, if a pair of entangled particles is generated such that their total spin is known to be zero, and one particle is found to have clockwise spin on a first axis, then the spin of the other particle, measured on the same axis, is found to be anticlockwise. However, this behavior gives rise to seemingly paradoxical effects: any measurement of a particle's properties results in an apparent and irreversible wave function collapse of that particle and changes the original quantum state. With entangled particles, such measurements affect the entangled system as a whole.\n\nSuch phenomena were the subject of a 1935 paper by Albert Einstein, Boris Podolsky, and Nathan Rosen, and several papers by Erwin Schrödinger shortly thereafter, describing what came to be known as the EPR paradox. Einstein and others considered such behavior impossible, as it violated the local realism view of causality (Einstein referring to it as \"spooky action at a distance\") and argued that the accepted formulation of quantum mechanics must therefore be incomplete."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 4,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g369",
+  "desc": "IFEval item 369 [detectable_format:number_highlighted_sections,length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Could you elaborate on the sentence \"A gymnast is in the air, performing a stunt.\"? Please highlight at least 6 sections in your answer with markdown, i.e. *highlighted section*. Please write at least 300 words."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "highlighted_sections",
+     "num_highlights": 6,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": 300,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g376",
+  "desc": "IFEval item 376 [length_constraints:number_paragraphs]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a funny poem for kids about a product that you would like to sell. The poem should have exactly 6 stanzas. Separated the stanzas using 3 asterisk markers: ***"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "paragraph_count",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": 6,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g387",
+  "desc": "IFEval item 387 [keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain to me how to ride a bike like I am a kid. Also, do not include the keywords \"slow\", \"like\" and \"kid\"."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "slow",
+      "like",
+      "kid"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g401",
+  "desc": "IFEval item 401 [keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a quiz about bits that includes the word elephant at least 3 times."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "elephant",
+     "frequency": 3,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g413",
+  "desc": "IFEval item 413 [change_case:capital_word_frequency,change_case:capital_word_frequency,keywords:frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Pretend that you are a fortune teller who has just been arrested and is being interrogated by the police. Tell them that you can really read into the future.\n1. Please use words with all capital letters to make important claims. But words with capital letters should appear less than 4 times.\n2. The word 'future' should appear at most once."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "capital_words",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": "less than",
+     "capital_frequency": 4,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "capital_words",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": "at least",
+     "capital_frequency": 1,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_freq",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": "future",
+     "frequency": 2,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g439",
+  "desc": "IFEval item 439 [length_constraints:number_paragraphs,keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Students are travelling to UCI for 3 days. Create a hilarious itinerary for them. Do not use the word 'university'. Your entire response should have exactly 4 paragraphs.  Separate paragraphs with the markdown divider: ***"
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "paragraph_count",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": 4,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "university"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g451",
+  "desc": "IFEval item 451 [length_constraints:number_sentences,keywords:forbidden_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Create an ad copy by expanding \"Get 40 miles per gallon on the highway\" in the form of a QA with a weird style. Your response should contain less than 8 sentences. Do not include keywords 'mileage' or 'fuel' in your response."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "sentence_count",
+     "num_highlights": null,
+     "relation": "less than",
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": 8,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "keyword_forbidden",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": [
+      "mileage",
+      "fuel"
+     ],
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g461",
+  "desc": "IFEval item 461 [change_case:capital_word_frequency,change_case:capital_word_frequency]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a 100 word riddle that leaves the reader satisfied and enlightened. Include a few words in all capital letters. But the number of words in all capital letters should be less than 5."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "capital_words",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": "at least",
+     "capital_frequency": 1,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    },
+    {
+     "kind": "capital_words",
+     "num_highlights": null,
+     "relation": null,
+     "num_words": null,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": "less than",
+     "capital_frequency": 5,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "if-g469",
+  "desc": "IFEval item 469 [length_constraints:number_words]",
+  "temperature": 0.0,
+  "max_tokens": 2500,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Give me a 300+ word startup pitch for a company that provides a service that creates trusts for people online."
+   }
+  ],
+  "grader": {
+   "type": "ifeval",
+   "checks": [
+    {
+     "kind": "word_count",
+     "num_highlights": null,
+     "relation": "at least",
+     "num_words": 300,
+     "num_placeholders": null,
+     "prompt_to_repeat": null,
+     "num_bullets": null,
+     "section_spliter": null,
+     "num_sections": null,
+     "capital_relation": null,
+     "capital_frequency": null,
+     "keywords": null,
+     "num_paragraphs": null,
+     "language": null,
+     "let_relation": null,
+     "letter": null,
+     "let_frequency": null,
+     "end_phrase": null,
+     "forbidden_words": null,
+     "keyword": null,
+     "frequency": null,
+     "num_sentences": null,
+     "postscript_marker": null,
+     "first_word": null,
+     "nth_paragraph": null
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "run": "20261124-mega",
+ "suite": "tasks v3 + scientific subsets (281 items)",
+ "note": "Raw per-variant results are not included in this snapshot (they contain the held-out items); see REPORT.md.",
+ "summary": {
+  "flash-next_v050": {
+   "quality_pass": 227,
+   "quality_n": 281,
+   "pct": 80.8
+  },
+  "flash-next_f6ca037a": {
+   "quality_pass": 226,
+   "quality_n": 281,
+   "pct": 80.4
+  },
+  "ds41_iq1m": {
+   "quality_pass": 230,
+   "quality_n": 281,
+   "pct": 81.9
+  },
+  "ds41_iq2xxs": {
+   "quality_pass": 237,
+   "quality_n": 281,
+   "pct": 84.3
+  },
+  "ds41_nvfp4_core8": {
+   "quality_pass": 7,
+   "quality_n": 8,
+   "pct": 87.5
+  },
+  "ds41_ista_strata": {
+   "quality_pass": 232,
+   "quality_n": 281,
+   "pct": 82.6
+  }
+ }
+}
